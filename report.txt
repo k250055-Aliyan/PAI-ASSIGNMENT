@@ -1,0 +1,34 @@
+==============================================================
+ CITY GUARD REPORT - Lahore, Punjab, Pakistan
+ Generated: 2026-12-07 20:59
+==============================================================
+
+Last 7 days of weather (Pakistan Weather Dataset)
+Date        Max Temp  Rain?   Condition
+2024-12-24  13.4      No      Clear / Sunny
+2024-12-25  17.2      No      Clear / Sunny
+2024-12-26  22.0      No      Clear / Sunny
+2024-12-27  19.9      No      Clear / Sunny
+2024-12-28  17.0      No      Partly Cloudy
+2024-12-29  19.2      No      Clear / Sunny
+2024-12-30  16.1      No      Clear / Sunny
+
+Avg max temp: 17.8 C | Hottest: 22.0 C | Coolest: 13.4 C
+Rainy days: 0/7 (0% of days)
+
+Storm / severe weather alerts
+  None found.
+
+Seismic activity (within 300 km)
+  Earthquake dataset not loaded - skipped.
+
+ML prediction (rain tomorrow)
+  Chance of rain tomorrow: 45% (rain unlikely)
+
+Summary
+  Rain expected/recorded this week? NO
+  Storm/thunder warning?            NO
+
+  OVERALL RISK LEVEL: LOW
+
+Note: earthquakes cannot be predicted; this shows past activity only.
